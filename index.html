@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=DM+Serif+Text:ital@0;1&family=Pacifico&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+AU+SA:wght@100..400&family=Playwrite+IN:wght@100..400&family=Rubik+Vinyl&display=swap" rel="stylesheet">
+
+    <title>Mon App de Musique</title>
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <h1> App Music</h1>
+    <p>Ecoutez vos musiques préférées en toute détente</p>
+  <div class="container">
+
+    <!--partie de la liste des songs-->
+    <section class="playlist">
+
+        <ul>
+            <li><button class="playlist">Ma Playlist <i class="fa-solid fa-headphones"></i></button></i></li>
+            <li><button class="favor">Favoris <i class="fa-solid fa-heart"></i></button></li>
+        </ul>
+
+        <div class="cercle">
+            <img src="images/pexels-ahmetyuksek-32377813.jpg" alt="">
+            <h3>YUMA LOVE</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-cottonbro-6864494.jpg" alt="">
+            <h3>MALA</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-cottonbro-6875119.jpg" alt="">
+            <h3>REDRUM</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-cottonbro-6875742.jpg" alt="">
+            <h3>FOCUS</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-davegarcia-32404132.jpg" alt="">
+            <h3>LA TAREA</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-elifnur-gokmenoglu-54877017-13233605.jpg" alt="">
+            <h3>FLASHBACK</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-eva-bronzini-6261275.jpg" alt="">
+            <h3>FOUTAISE</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-fotios-photos-23833883.jpg" alt="">
+            <h3>IF WE BEING REAL</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-koolshooters-6621706.jpg" alt="">
+            <h3>TO THE MOON</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-lany-12801797.jpg" alt="">
+            <h3>MAMAN JAI MAL</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-mahdi-yousefi-1276588-2885788.jpg" alt="">
+            <h3>TIME AROUND</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-monstera-17332012.jpg" alt="">
+            <h3>MONTAGEM</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-rana-aldemir-2151415483-32072555.jpg" alt="">
+            <h3>PASSO BEM SOLTO</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-roman-odintsov-5061198.jpg" alt="">
+            <h3>SLOWED REVERB</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+        <div class="cercle">
+            <img src="images/pexels-tima-miroshnichenko-6827400.jpg" alt="">
+            <h3>DIOR</h3>
+            <i class="fa-regular fa-heart"></i>
+            <button class="lancePlay">Play</button>
+        </div>
+
+    </section>
+
+    <!--partie ou la musique se joue-->
+    <section class="play">
+
+        <div class="image">
+            <img src="images/pexels-ahmetyuksek-32377813.jpg" id="picture"  alt="">
+        </div>
+        <div class="details">
+            <h2 class="title">YUMA LOVE</h2>
+            <span class="artist">Yuma</span>
+        </div>
+        <audio id="song" src="songs/Yuma_Love__Radio_Edit_(256k).mp3"></audio>
+        <input type="range" class="progress-bar" id="progress" value="0" >
+        <div class="time">
+            <span id="start">00:00</span>
+            <span id="end">00:00</span>
+        </div>
+        <div class="action">
+            <button class="prevBtn"> <i class="fa-solid fa-backward"></i> </button>
+            <button class="playBtn"><i class="fa-solid fa-pause" id="icon"></i></button>
+            <button class="nextBtn"> <i class="fa-solid fa-forward"></i> </button>
+        </div>
+
+    </section>
+
+  </div> 
+ 
+    <audio src="songs/POP_SMOKE_-_DIOR__OFFICIAL_VIDEO_(251).mp3"></audio>
+
+</body>
+</html>
